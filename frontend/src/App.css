@@ -1,0 +1,679 @@
+
+.app-shell {
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+  background: #f4f7fb;
+  color: #17243a;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100vh;
+  overflow-y: auto;
+  background: #101c32;
+  color: white;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  z-index: 1000;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+  margin-bottom: 48px;
+}
+
+.brand-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: #3778ed;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.brand h2 {
+  font-size: 17px;
+  margin: 0;
+}
+
+.brand span {
+  font-size: 11px;
+  color: #a8b7ce;
+}
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: #b8c5d8;
+  padding: 13px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.navigation a:hover,
+.navigation a.active {
+  background: #243b60;
+  color: white;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 15px 8px;
+  color: #b8c5d8;
+  font-size: 12px;
+}
+
+.online-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #38d996;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.main-content {
+  flex: 1;
+  height: 100vh;
+  margin-left: 250px;
+  padding: 36px 42px;
+  min-width: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 42px;
+}
+
+.eyebrow {
+  color: #477de0;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.topbar h1 {
+  font-size: 29px;
+  margin: 8px 0;
+}
+
+.subtitle,
+.section-heading p {
+  color: #7b8799;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.refresh-button {
+  background: #2768df;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 19px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.refresh-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 12px;
+}
+
+.section-heading h2 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.update-time {
+  font-size: 12px;
+  color: #8490a2;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.stat-card,
+.cloud-card,
+.feature-card {
+  background: white;
+  border: 1px solid #e6ebf2;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 3px 12px rgba(22, 42, 75, 0.04);
+}
+
+.stat-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.blue {
+  background: #e8f0ff;
+  color: #3778ed;
+}
+
+.green {
+  background: #e3f9ef;
+  color: #169e67;
+}
+
+.purple {
+  background: #f0eaff;
+  color: #8055dc;
+}
+
+.orange {
+  background: #fff0df;
+  color: #db852e;
+}
+
+.stat-card p {
+  color: #7d899a;
+  font-size: 13px;
+  margin: 17px 0 7px;
+}
+
+.stat-card h3 {
+  font-size: 21px;
+  margin: 0 0 7px;
+  overflow-wrap: anywhere;
+}
+
+.stat-card small {
+  color: #98a2b1;
+  font-size: 11px;
+}
+
+.content-section {
+  margin-top: 38px;
+}
+
+.cloud-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cloud-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  gap: 10px;
+}
+
+.provider-icon {
+  font-weight: bold;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.aws-icon {
+  background: #fff1dc;
+  color: #b8751c;
+}
+
+.azure-icon {
+  background: #e5f1ff;
+  color: #1474d4;
+}
+
+.cloud-card h3,
+.feature-card h3 {
+  margin: 0 0 9px;
+  font-size: 17px;
+}
+
+.cloud-card p,
+.feature-card p {
+  color: #78869a;
+  font-size: 13px;
+  line-height: 1.6;
+  min-height: 40px;
+}
+
+.status-pill {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.status-pill.pending {
+  color: #a66b15;
+  background: #fff2d9;
+}
+
+.status-pill.connected {
+  color: #14875b;
+  background: #e2f8ed;
+}
+
+.cloud-details {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #edf0f5;
+  padding-top: 12px;
+  margin-top: 12px;
+  font-size: 12px;
+}
+
+.cloud-details span {
+  color: #8490a2;
+}
+
+.cloud-details strong {
+  color: #36445b;
+}
+
+.feature-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.feature-card p {
+  margin-bottom: 0;
+}
+
+.error-message {
+  background: #fff0ef;
+  color: #b42318;
+  border: 1px solid #f4c5c1;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 24px;
+  font-size: 13px;
+}
+
+.footer {
+  border-top: 1px solid #e4eaf2;
+  margin-top: 45px;
+  padding: 22px 0;
+  color: #8a96a8;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 1000px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .main-content {
+    padding: 28px 24px;
+  }
+}
+
+@media (max-width: 700px) {
+  .app-shell {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    overflow: visible;
+  }
+
+  .brand {
+    margin-bottom: 18px;
+  }
+
+  .navigation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sidebar-footer {
+    margin-top: 20px;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .cloud-grid,
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .main-content {
+    height: auto;
+    margin-left: 0;
+    overflow: visible;
+    padding: 24px 16px;
+  }
+}
+/* Deployment Management */
+
+.deployment-card {
+  background: white;
+  border: 1px solid #e6ebf2;
+  border-radius: 12px;
+  padding: 26px;
+  box-shadow: 0 3px 12px rgba(22, 42, 75, 0.04);
+}
+
+.deployment-card h3 {
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-size: 18px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #36445b;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dce3ed;
+  border-radius: 7px;
+  background: white;
+  color: #17243a;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #3778ed;
+  box-shadow: 0 0 0 3px rgba(55, 120, 237, 0.1);
+}
+
+.deploy-button {
+  margin-top: 25px;
+  background: #2768df;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 24px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.deploy-button:hover {
+  background: #1854bd;
+}
+
+.deploy-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.deployment-success {
+  margin-top: 25px;
+  padding: 20px;
+  background: #eafaf2;
+  border: 1px solid #b8ebd0;
+  border-radius: 9px;
+}
+
+.deployment-success h3 {
+  color: #14875b;
+  margin-bottom: 18px;
+}
+
+.deployment-success a {
+  color: #2768df;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.deployment-message {
+  margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Infrastructure Comparison */
+.comparison-update {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 18px;
+}
+
+.comparison-card {
+  background: #ffffff;
+  border: 1px solid #e6ebf2;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 3px 12px rgba(22, 42, 75, 0.04);
+  min-width: 0;
+}
+
+.comparison-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.comparison-card-header > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.comparison-card-header h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.comparison-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #e8f0ff;
+  color: #2768df;
+  font-weight: 700;
+}
+
+.comparison-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.comparison-metrics > div {
+  background: #f5f8fc;
+  border-radius: 9px;
+  padding: 14px;
+  min-width: 0;
+}
+
+.comparison-metrics span {
+  display: block;
+  color: #7b8799;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.comparison-metrics strong {
+  display: block;
+  color: #17243a;
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+
+.comparison-details {
+  border-top: 1px solid #e9edf3;
+  margin-top: 20px;
+  padding-top: 15px;
+}
+
+.comparison-details h4 {
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.comparison-details p {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #718096;
+  font-size: 13px;
+  margin: 9px 0;
+  overflow-wrap: anywhere;
+}
+
+.comparison-details strong {
+  color: #17243a;
+  text-align: right;
+}
+
+.comparison-note {
+  color: #a66a12;
+  font-size: 12px;
+  margin-top: 14px;
+}
+
+.comparison-cloud-section {
+  margin-top: 28px;
+}
+
+.comparison-cloud-section > h3 {
+  font-size: 17px;
+}
+
+.comparison-cloud-section > p {
+  color: #7b8799;
+  font-size: 13px;
+}
+
+.comparison-cloud-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.comparison-cloud-card {
+  background: #fff;
+  border: 1px solid #e6ebf2;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.comparison-cloud-card > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.comparison-cloud-card h4 {
+  margin: 0;
+}
+
+.comparison-cloud-card p,
+.comparison-cloud-card small {
+  color: #7b8799;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .comparison-grid,
+  .comparison-cloud-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .comparison-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .comparison-details p {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .comparison-details strong {
+    text-align: left;
+  }
+}

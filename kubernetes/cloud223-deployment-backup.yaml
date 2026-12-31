@@ -1,0 +1,39 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cloud223-sample
+  labels:
+    app: cloud223-sample
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: cloud223-sample
+  template:
+    metadata:
+      labels:
+        app: cloud223-sample
+    spec:
+      containers:
+        - name: cloud223-sample
+          image: cloud223-sample:1.0
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8000
+              protocol: TCP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: cloud223-sample-service
+spec:
+  type: NodePort
+  selector:
+    app: cloud223-sample
+  ports:
+    - name: http
+      port: 8000
+      targetPort: 8000
+      nodePort: 30080
+      protocol: TCP
